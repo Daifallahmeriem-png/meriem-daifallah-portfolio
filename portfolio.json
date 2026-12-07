@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 3,
+  "personal": {
+    "name": "Meriem DAIFALLAH",
+    "title": "Urban planning student",
+    "availability": "Available for freelance",
+    "showGithubStats": true,
+    "photoUrl": "",
+    "photoX": 50,
+    "photoY": 50,
+    "photoZoom": 1,
+    "bio": "I'm a third-year Computer Science student who enjoys building small tools that make everyday life a little easier. I'm looking for an internship where I can learn from a kind, curious team.",
+    "email": "meriemdf377@gmail.com",
+    "location": "Skikda ,Algeria ",
+    "linkedin": "",
+    "github": "https://github.com/Daifallahmeriem-png",
+    "otherLinks": [
+      {
+        "id": "link-616342af-9f0c-4daf-a318-d9245b3ee1aa",
+        "label": "Blog",
+        "url": ""
+      }
+    ]
+  },
+  "education": [
+    {
+      "id": "education-78efd417-da15-403b-819a-0026f1da3501",
+      "institution": "University of Salah Boubnider Costantine3",
+      "degree": "Urban planning ",
+      "graduationYear": 2026,
+      "description": "Relevant modules: Data Structures, Web Development, Databases."
+    }
+  ],
+  "experience": [
+    {
+      "id": "experience-bf59a4d5-0cfd-45a2-8b3a-46ae345fb815",
+      "role": "Web Development Intern",
+      "organization": "Bright Labs",
+      "period": "Jun 2025 – Aug 2025",
+      "description": "Built reusable UI components in React and helped ship a customer dashboard used by 2,000+ people."
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-ff7daa6a-9601-4d7f-b63c-dc8347cb6fd5",
+      "name": "TypeScript",
+      "proficiency": "Advanced"
+    },
+    {
+      "id": "skill-4b164329-b115-4336-94ef-fee16ce57960",
+      "name": "React",
+      "proficiency": "Intermediate"
+    },
+    {
+      "id": "skill-57b8d209-4e24-4271-ada4-1054916bd0a0",
+      "name": "Python",
+      "proficiency": "Intermediate"
+    },
+    {
+      "id": "skill-e52ebadb-1cb9-442f-91cb-f8871373d47d",
+      "name": "Git",
+      "proficiency": "Beginner"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-4aa18fc0-c7a2-4c74-b490-30d4891c1c7a",
+      "title": "Campus events app",
+      "description": "A mobile-friendly web app that lists student events and lets clubs post updates. Built with React and Firebase.",
+      "links": [
+        {
+          "id": "link-ef1ac975-a0c2-4a85-855a-bda5b996d35e",
+          "label": "Live demo",
+          "url": "https://campus-events.example.com"
+        },
+        {
+          "id": "link-df15aebb-d0f7-40f5-9845-d60b777e8ca1",
+          "label": "Source",
+          "url": "https://github.com/amina-yusuf/campus-events"
+        }
+      ],
+      "imageUrl": "",
+      "tags": [
+        "React",
+        "Firebase",
+        "TypeScript"
+      ],
+      "startDate": "2025",
+      "endDate": "",
+      "featured": true
+    },
+    {
+      "id": "project-8755e26c-2b1f-476b-ae12-75b99e4ac15b",
+      "title": "Study timer",
+      "description": "A tiny focus timer with a Pomodoro mode and simple stats. My first project using TypeScript.",
+      "links": [
+        {
+          "id": "link-678db65b-fb6b-4a2a-9135-48dfb12dbb83",
+          "label": "Source",
+          "url": "https://github.com/amina-yusuf/study-timer"
+        }
+      ],
+      "imageUrl": "",
+      "tags": [
+        "TypeScript",
+        "CSS"
+      ],
+      "startDate": "2024",
+      "endDate": "",
+      "featured": false
+    }
+  ],
+  "publications": [],
+  "certifications": [
+    {
+      "id": "certification-0506c71e-1547-4bda-94b4-3806bfcef37e",
+      "name": "Responsive Web Design",
+      "issuer": "freeCodeCamp",
+      "year": 2026,
+      "url": "https://freecodecamp.example.com/cert"
+    }
+  ],
+  "awards": [
+    {
+      "id": "award-8252c32e-8c2e-493f-afea-88b67b8e87da",
+      "title": "Best First-Year Project",
+      "issuer": "University of Nairobi",
+      "year": 2026,
+      "description": "Awarded for the campus events app at the end-of-year showcase."
+    }
+  ],
+  "customSections": [],
+  "visibility": {
+    "hero": true,
+    "about": true,
+    "education": true,
+    "experience": true,
+    "skills": true,
+    "projects": true,
+    "publications": true,
+    "certifications": true,
+    "awards": true,
+    "custom": true,
+    "contact": true
+  },
+  "sectionOrder": [
+    "about",
+    "education",
+    "experience",
+    "skills",
+    "projects",
+    "publications",
+    "certifications",
+    "awards",
+    "custom",
+    "contact"
+  ],
+  "sectionTitles": {},
+  "theme": {
+    "template": "minimal",
+    "primaryColor": "#0369a1",
+    "fontSet": "serif",
+    "background": "mesh",
+    "colorMode": "dark",
+    "surfaceRadius": "rounded",
+    "density": "compact",
+    "showNav": true,
+    "heroStyle": "centered"
+  },
+  "updatedAt": "2026-12-07T09:17:39.019Z"
+}
